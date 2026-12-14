@@ -3,14 +3,12 @@ title: 'Reading List 2026'
 description: 'Books I read in 2026'
 pubDate: 'Oct 25 2026'
 tags: ["reading"]
+updatedDate: 'Dec 14 2026'
 ---
-
-## Currently Reading
-
-- [Sapiens: A Brief History of Humankind](https://www.ynharari.com/book/sapiens/) by *Yuval Noah Harari*
 
 ## Completed Reading
 
+- [Sapiens: A Brief History of Humankind](https://www.ynharari.com/book/sapiens/) by *Yuval Noah Harari*
 - [More Everything Forever: AI Overlords, Space Empires, and Silicon Valley's Crusade to Control the Fate of Humanity](https://www.amazon.in/More-Everything-Forever-Overlords-Humanity/dp/1541619595) by *Adam Becker*
 - [The Accidental Billionaires](https://en.wikipedia.org/wiki/The_Accidental_Billionaires) by *Ben Mezrich*
 - [Ten Arguments for Deleting Your Social Media Accounts Right Now](https://www.amazon.in/Arguments-Deleting-Social-Accounts-International/dp/125019668X) by *Jaron Lanier*
